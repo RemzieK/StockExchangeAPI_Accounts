@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain.services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|solutionrelative:accounts.domain.services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain.services\\accountservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|solutionrelative:accounts.domain.services\\accountservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CA756A-398D-4A00-971D-B3876D206F78}|Accounts.Infrastructure\\Accounts.Infrastructure.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CA756A-398D-4A00-971D-B3876D206F78}|Accounts.Infrastructure\\Accounts.Infrastructure.csproj|solutionrelative:accounts.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain.services\\walletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|solutionrelative:accounts.domain.services\\walletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain\\interfaces\\istockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|solutionrelative:accounts.domain\\interfaces\\istockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain\\interfaces\\ipasswordhasing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|solutionrelative:accounts.domain\\interfaces\\ipasswordhasing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|solutionrelative:accounts.domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain\\abstraction\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|solutionrelative:accounts.domain\\abstraction\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain\\abstraction\\services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|solutionrelative:accounts.domain\\abstraction\\services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F5A7A5E-C6A3-4BEE-962E-842C7E5F3005}|Accounts.API\\Accounts.API.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F5A7A5E-C6A3-4BEE-962E-842C7E5F3005}|Accounts.API\\Accounts.API.csproj|solutionrelative:accounts.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain\\interfaces\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|solutionrelative:accounts.domain\\interfaces\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CA756A-398D-4A00-971D-B3876D206F78}|Accounts.Infrastructure\\Accounts.Infrastructure.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CA756A-398D-4A00-971D-B3876D206F78}|Accounts.Infrastructure\\Accounts.Infrastructure.csproj|solutionrelative:accounts.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|solutionrelative:accounts.domain\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CA756A-398D-4A00-971D-B3876D206F78}|Accounts.Infrastructure\\Accounts.Infrastructure.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.infrastructure\\dto\\usersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CA756A-398D-4A00-971D-B3876D206F78}|Accounts.Infrastructure\\Accounts.Infrastructure.csproj|solutionrelative:accounts.infrastructure\\dto\\usersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain.services\\passwordhashing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|solutionrelative:accounts.domain.services\\passwordhashing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain.services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|solutionrelative:accounts.domain.services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain.services\\autorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|solutionrelative:accounts.domain.services\\autorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain.services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40E167A-FE9F-49EC-9957-92E429B89EFE}|Accounts.Domain.Services\\Accounts.Domain.Services.csproj|solutionrelative:accounts.domain.services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|c:\\users\\remi\\pictures\\visualstudio\\accounts.api\\accounts.domain\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308006B9-071B-467C-AB0E-BC18607F1295}|Accounts.Domain\\Accounts.Domain.csproj|solutionrelative:accounts.domain\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountServices.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\AccountServices.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain.Services\\AccountServices.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\AccountServices.cs",
+              "RelativeToolTip": "Accounts.Domain.Services\\AccountServices.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T09:25:44.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IStockRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Interfaces\\IStockRepository.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain\\Interfaces\\IStockRepository.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Interfaces\\IStockRepository.cs",
+              "RelativeToolTip": "Accounts.Domain\\Interfaces\\IStockRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-27T17:29:46.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WalletService.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\WalletService.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain.Services\\WalletService.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\WalletService.cs",
+              "RelativeToolTip": "Accounts.Domain.Services\\WalletService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-28T17:30:07.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Accounts.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Accounts.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwJEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-16T08:20:40.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Entities\\Account.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain\\Entities\\Account.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Entities\\Account.cs",
+              "RelativeToolTip": "Accounts.Domain\\Entities\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-16T08:19:53.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Abstraction\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain\\Abstraction\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Abstraction\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Accounts.Domain\\Abstraction\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-17T18:30:34.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Abstraction\\Services\\IJwtService.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain\\Abstraction\\Services\\IJwtService.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Abstraction\\Services\\IJwtService.cs",
+              "RelativeToolTip": "Accounts.Domain\\Abstraction\\Services\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-17T18:31:43.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.API\\Program.cs",
+              "RelativeDocumentMoniker": "Accounts.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.API\\Program.cs",
+              "RelativeToolTip": "Accounts.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwDcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-28T17:37:42.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Interfaces\\IAccountRepository.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain\\Interfaces\\IAccountRepository.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Interfaces\\IAccountRepository.cs",
+              "RelativeToolTip": "Accounts.Domain\\Interfaces\\IAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-27T17:36:07.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "Accounts.Domain\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-17T19:23:10.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain.Services\\AuthenticationService.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\AuthenticationService.cs",
+              "RelativeToolTip": "Accounts.Domain.Services\\AuthenticationService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-16T08:20:06.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPasswordHasing.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Interfaces\\IPasswordHasing.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain\\Interfaces\\IPasswordHasing.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Interfaces\\IPasswordHasing.cs",
+              "RelativeToolTip": "Accounts.Domain\\Interfaces\\IPasswordHasing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-17T18:32:25.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "Accounts.Infrastructure\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeToolTip": "Accounts.Infrastructure\\Repositories\\Repository.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwE8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-17T19:22:10.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UsersDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Infrastructure\\DTO\\UsersDTO.cs",
+              "RelativeDocumentMoniker": "Accounts.Infrastructure\\DTO\\UsersDTO.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Infrastructure\\DTO\\UsersDTO.cs",
+              "RelativeToolTip": "Accounts.Infrastructure\\DTO\\UsersDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-17T19:22:54.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain.Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\JwtService.cs",
+              "RelativeToolTip": "Accounts.Domain.Services\\JwtService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAIBJwEYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-16T08:20:17.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PasswordHashing.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\PasswordHashing.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain.Services\\PasswordHashing.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\PasswordHashing.cs",
+              "RelativeToolTip": "Accounts.Domain.Services\\PasswordHashing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-12-20T16:37:15.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AutorizationService.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\AutorizationService.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain.Services\\AutorizationService.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\AutorizationService.cs",
+              "RelativeToolTip": "Accounts.Domain.Services\\AutorizationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-16T08:20:13.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain.Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain.Services\\UserService.cs",
+              "RelativeToolTip": "Accounts.Domain.Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-16T08:20:22.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Entities\\Users.cs",
+              "RelativeDocumentMoniker": "Accounts.Domain\\Entities\\Users.cs",
+              "ToolTip": "C:\\Users\\Remi\\Pictures\\VisualStudio\\Accounts.API\\Accounts.Domain\\Entities\\Users.cs",
+              "RelativeToolTip": "Accounts.Domain\\Entities\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-16T08:19:51.731Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
